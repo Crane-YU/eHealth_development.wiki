@@ -18,3 +18,6 @@
 ## Stage 3 <Final stage>
 1. Combine the hardware and software part
 2. Check the functionality of the web
+
+# Document resource:
+
