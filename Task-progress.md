@@ -1,4 +1,4 @@
-# Task overview
+# Task overview (add missing parts in the following stages)
 1. To help people with the monitoring system using different sensors provided by Myhealth kits
 2. Try to upload the data from Arduino into database and use Django to fetch data from database
 3. Web design for real time monitoring (Hardest part)
