@@ -20,7 +20,7 @@
 1. Combine the hardware and software part
 2. Check the functionality of the web
 
-# Document resource:
+# Document resource
 #### web link and other code source link
 
 # Data analysis
